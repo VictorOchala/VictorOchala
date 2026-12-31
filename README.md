@@ -20,50 +20,26 @@ My analytical focus includes sales performance, profitability, customer behaviou
 
 ## Featured Portfolio Projects
 
-### 1. Global Electronics Retailer Analysis
+### 1. Bank Customer Churn Analysis
+Analysis of 10,000 bank customers across France, Germany and Spain to identify churn patterns, high-risk customer segments and retention opportunities.
 
-An end-to-end retail business intelligence project examining sales performance, profitability, customer retention and commercial performance.
+**Tools:** SQL Server, T-SQL, Power BI and DAX.
 
-**Key skills demonstrated:**
+[View project](https://github.com/VictorOchala/bank-customer-churn-analysis)
 
-- Data cleaning and transformation
-- Relational data modelling
-- KPI development and analysis
-- Interactive dashboard development
-- Commercial performance analysis
-- Business insights and recommendations
-- Data validation and quality assurance
+### 2. UK Railway Performance Analysis
+Analysis of railway ticket sales, service reliability, travel demand and passenger purchasing behaviour.
 
-**Tools:** Excel, Power BI, Power Query, DAX and Python.
+**Tools:** Excel, Power Query, Power BI and DAX.
 
-[View the complete retail portfolio project](https://github.com/VictorOchala/global-electronics-retailer-analysis)
+[View project](https://github.com/VictorOchala/uk-railway-performance-analysis)
 
-### 2. Bank Customer Churn Analysis
+### 3. NHS A&E Performance Analysis
+Interactive dashboard analysing NHS A&E demand, waiting times and regional performance across England in 2025/26.
 
-An end-to-end SQL Server and Power BI project analysing 10,000 bank customers across France, Germany and Spain to identify customer segments for retention investigation.
+**Tools:** Microsoft Excel.
 
-**Key findings:**
-
-- Overall customer churn rate: 20.37%
-- Customer retention rate: 79.63%
-- Germany recorded the highest country churn rate at 32.44%
-- Inactive German customers recorded a churn rate of 41.08%
-
-**Key skills demonstrated:**
-
-- SQL Server database development
-- T-SQL querying and data transformation
-- Data cleaning, reconciliation and validation
-- SQL reporting views
-- DAX measure development
-- Interactive Power BI dashboards
-- Dynamic conditional formatting
-- Customer segmentation and retention analysis
-- Technical documentation and testing
-
-**Tools:** SQL Server, SSMS, T-SQL, Power BI, DAX and Python.
-
-[View the complete bank customer churn portfolio project](https://github.com/VictorOchala/bank-customer-churn-analysis)
+[View project](https://github.com/VictorOchala/nhs-ae-performance-analysis)
 
 ## Areas of Interest
 
